@@ -1,8 +1,10 @@
 # Nine seconds before the deadline
 
-[![bounty](https://img.shields.io/badge/bounty-%24100-brightgreen)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600)
-[![platform](https://img.shields.io/badge/platform-X%20video-blue)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600)
-[![status](https://img.shields.io/badge/status-video%20ready-orange)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600)
+[![make.fun · post-x-nine-seconds-before-the-20261129-0600](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
+[![rank](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/greydi92/post-x-nine-seconds-before-the-20261129-0600/rank.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
+[![reward](https://make.fun/badge/post-x-nine-seconds-before-the-20261129-0600/greydi92/post-x-nine-seconds-before-the-20261129-0600/reward.svg)](https://make.fun/bounty/post-x-nine-seconds-before-the-20261129-0600?utm_source=github&utm_medium=readme&utm_campaign=post-x-nine-seconds-before-the-20261129-0600)
+
+Join make.fun with referral code `qgn48q27`: https://make.fun/r/qgn48q27
 
 A 40-second vertical video about the final seconds before a contest closes,
 made for the make.fun bounty
